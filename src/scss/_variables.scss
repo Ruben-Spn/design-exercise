@@ -1,0 +1,142 @@
+// ==========================================================================
+// Design Tokens — Override Bootstrap defaults BEFORE importing Bootstrap
+// ==========================================================================
+
+// --------------------------------------------------------------------------
+// Colors
+// --------------------------------------------------------------------------
+$white:    #ffffff;
+$gray-100: #f8fafc;
+$gray-200: #e2e8f0;
+$gray-300: #cbd5e1;
+$gray-400: #94a3b8;
+$gray-500: #64748b;
+$gray-600: #475569;
+$gray-700: #334155;
+$gray-800: #1e293b;
+$gray-900: #0f172a;
+
+$primary:   #2563eb;
+$secondary: #1e3a5f;
+$success:   #10b981;
+$info:      #06b6d4;
+$warning:   #f59e0b;
+$danger:    #ef4444;
+$light:     $gray-100;
+$dark:      $gray-900;
+
+$body-color:     $gray-600;
+$body-bg:        $white;
+$headings-color: $gray-800;
+
+// --------------------------------------------------------------------------
+// Typography
+// --------------------------------------------------------------------------
+$font-family-base: "Inter", system-ui, -apple-system, "Segoe UI", roboto,
+  "Helvetica Neue", arial, sans-serif;
+$font-family-sans-serif: $font-family-base;
+
+$font-size-base: 1rem;
+$font-size-sm:   0.875rem;
+$font-size-lg:   1.125rem;
+$font-size-xs:   0.75rem;
+$font-size-xl:   1.25rem;
+
+$h1-font-size: 3.25rem;
+$h2-font-size: 2rem;
+$h3-font-size: 1.75rem;
+$h4-font-size: 1.25rem;
+$h5-font-size: 1.25rem;
+$h6-font-size: 1rem;
+
+$headings-line-height: 1.15;
+$headings-letter-spacing: -0.02em;
+
+$font-weight-light:  300;
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold:   700;
+
+$headings-font-weight: $font-weight-bold;
+$line-height-base: 1.6;
+
+$lead-font-size:   $font-size-xl;
+$lead-font-weight: $font-weight-normal;
+
+// --------------------------------------------------------------------------
+// Spacing
+// --------------------------------------------------------------------------
+$spacer: 1rem;
+
+// --------------------------------------------------------------------------
+// Grid & Container
+// --------------------------------------------------------------------------
+$grid-gutter-width: 1.5rem;
+$container-padding-x: 2rem;
+$grid-breakpoint-up: 750px;
+
+// --------------------------------------------------------------------------
+// Border Radius
+// --------------------------------------------------------------------------
+$border-radius:    0.75rem;
+$border-radius-sm: 0.75rem;
+$border-radius-lg: 0.75rem;
+$border-radius-xl: 0.75rem;
+$border-radius-pill: 50rem;
+
+// --------------------------------------------------------------------------
+// Shadows
+// --------------------------------------------------------------------------
+$box-shadow:    0 0.125rem 0.5rem rgba($gray-900, 0.08);
+$box-shadow-sm: 0 0.0625rem 0.25rem rgba($gray-900, 0.05);
+$box-shadow-lg: 0 0.5rem 1.5rem rgba($gray-900, 0.1);
+
+// --------------------------------------------------------------------------
+// Buttons
+// --------------------------------------------------------------------------
+$btn-padding-y:      0.625rem;
+$btn-padding-x:      1.5rem;
+$btn-font-weight:    $font-weight-semibold;
+$btn-border-radius:  $border-radius;
+$btn-padding-y-lg:   0.75rem;
+$btn-padding-x-lg:   2rem;
+
+// --------------------------------------------------------------------------
+// Cards
+// --------------------------------------------------------------------------
+$card-spacer-y: 1.5rem;
+$card-spacer-x: 1.5rem;
+$card-border-radius: $border-radius-lg;
+$card-border-color: $gray-200;
+$card-cap-padding-y: 1rem;
+
+// --------------------------------------------------------------------------
+// Navbar
+// --------------------------------------------------------------------------
+$navbar-padding-y:          1rem;
+$navbar-brand-font-size:    1.5rem;
+$navbar-dark-color:         rgba($white, 0.85);
+$navbar-dark-hover-color:   $white;
+$navbar-dark-active-color:  $white;
+
+// --------------------------------------------------------------------------
+// Accordion
+// --------------------------------------------------------------------------
+$accordion-border-radius: $border-radius-lg;
+$accordion-border-color:  $gray-200;
+
+// --------------------------------------------------------------------------
+// Forms / Inputs
+// --------------------------------------------------------------------------
+$input-padding-y:      0.625rem;
+$input-padding-x:      1rem;
+$input-border-radius:  $border-radius;
+$input-border-color:   $gray-300;
+
+// --------------------------------------------------------------------------
+// Bootstrap Feature Flags
+// --------------------------------------------------------------------------
+$enable-shadows:          true;
+$enable-rounded:          true;
+$enable-negative-margins: true;
