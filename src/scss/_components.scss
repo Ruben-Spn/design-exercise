@@ -1,10 +1,3 @@
-// ==========================================================================
-// Custom Component Styles
-// ==========================================================================
-
-// --------------------------------------------------------------------------
-// Typography: Headings — exact line-heights and tracking per spec
-// --------------------------------------------------------------------------
 h1, .h1 { font-size: $h1-font-size; line-height: 3.75rem; letter-spacing: $headings-letter-spacing; }
 h2, .h2 { font-size: $h2-font-size; line-height: 2.5rem; letter-spacing: $headings-letter-spacing; }
 h3, .h3 { font-size: $h3-font-size; line-height: 2.125rem; letter-spacing: $headings-letter-spacing; }
@@ -12,18 +5,12 @@ h4, .h4 { font-size: $h4-font-size; line-height: 1.75rem; letter-spacing: $headi
 h5, .h5 { font-size: $h5-font-size; line-height: 1.5rem; letter-spacing: $headings-letter-spacing; }
 h6, .h6 { font-size: $h6-font-size; line-height: 1.1875rem; letter-spacing: $headings-letter-spacing; }
 
-// --------------------------------------------------------------------------
-// Typography: Paragraph sizes
-// --------------------------------------------------------------------------
 .text-xl { font-size: $font-size-xl; line-height: 2rem; }
 .text-lg { font-size: $font-size-lg; line-height: 1.75rem; }
 .text-md { font-size: $font-size-base; line-height: 1.75rem; }
 .text-sm { font-size: $font-size-sm; line-height: 1.25rem; }
 .text-xs { font-size: $font-size-xs; line-height: 1.25rem; }
 
-// --------------------------------------------------------------------------
-// Typography: Overline
-// --------------------------------------------------------------------------
 .overline-lg {
   font-size: $font-size-sm;
   line-height: 1.25rem;
@@ -32,18 +19,12 @@ h6, .h6 { font-size: $h6-font-size; line-height: 1.1875rem; letter-spacing: $hea
   font-weight: $font-weight-semibold;
 }
 
-// --------------------------------------------------------------------------
-// Layout: section spacing under 750px
-// --------------------------------------------------------------------------
 @media (max-width: 749px) {
   section {
     margin-bottom: 4rem;
   }
 }
 
-// --------------------------------------------------------------------------
-// Layout: .container override — responsive horizontal padding
-// --------------------------------------------------------------------------
 body {
   overflow-x: hidden;
 }
@@ -62,17 +43,11 @@ body {
   }
 }
 
-// --------------------------------------------------------------------------
-// Layout: .grid-default — 12-column row with gutter
-// --------------------------------------------------------------------------
 .grid-default {
   @include make-row();
   min-width: 0;
 }
 
-// --------------------------------------------------------------------------
-// Site Header
-// --------------------------------------------------------------------------
 .site-header-wrapper {
   position: fixed;
   top: 0;
@@ -139,9 +114,6 @@ body {
   }
 }
 
-// --------------------------------------------------------------------------
-// Buttons
-// --------------------------------------------------------------------------
 .btn {
   display: inline-flex;
   align-items: center;
@@ -191,9 +163,6 @@ body {
   }
 }
 
-// --------------------------------------------------------------------------
-// Tag — non-interactive label (no hover state)
-// --------------------------------------------------------------------------
 .tag {
   display: inline-flex;
   align-items: center;
@@ -240,9 +209,6 @@ body {
   }
 }
 
-// --------------------------------------------------------------------------
-// Hero Section
-// --------------------------------------------------------------------------
 .hero {
   min-height: 100vh;
   display: flex;
@@ -312,9 +278,6 @@ body {
   }
 }
 
-// --------------------------------------------------------------------------
-// Hero Card (right side panel)
-// --------------------------------------------------------------------------
 .hero-card {
   border-radius: $border-radius-lg;
   border-bottom-right-radius: 5rem;
@@ -395,9 +358,6 @@ body {
   }
 }
 
-// --------------------------------------------------------------------------
-// Card Mockup (hero credit card visual)
-// --------------------------------------------------------------------------
 .card-mockup {
   background: $gray-900;
   border-radius: $border-radius-lg;
@@ -451,9 +411,6 @@ body {
   }
 }
 
-// --------------------------------------------------------------------------
-// Partner Logos Row
-// --------------------------------------------------------------------------
 .partner-logos {
   display: flex;
   align-items: center;
@@ -473,9 +430,6 @@ body {
   }
 }
 
-// --------------------------------------------------------------------------
-// Media + Text Section
-// --------------------------------------------------------------------------
 .media-text {
   padding: map-get($spacers, 8) 0;
 
@@ -824,9 +778,6 @@ body {
   }
 }
 
-// --------------------------------------------------------------------------
-// Feature Sections (alternating layout)
-// --------------------------------------------------------------------------
 .feature-section {
   padding: map-get($spacers, 8) 0;
 
@@ -869,9 +820,6 @@ body {
   }
 }
 
-// --------------------------------------------------------------------------
-// Tech Stack Cards
-// --------------------------------------------------------------------------
 .tech-card {
   background: $white;
   border: 1px solid $gray-200;
@@ -907,9 +855,6 @@ body {
   }
 }
 
-// --------------------------------------------------------------------------
-// Download Section
-// --------------------------------------------------------------------------
 .download-section {
   padding: map-get($spacers, 8) 0;
 
@@ -955,9 +900,6 @@ body {
   }
 }
 
-// --------------------------------------------------------------------------
-// Newsletter CTA Banner
-// --------------------------------------------------------------------------
 .newsletter-banner {
   background: linear-gradient(135deg, $primary 0%, darken($primary, 8%) 100%);
   border-radius: $border-radius-xl;
@@ -993,9 +935,6 @@ body {
   }
 }
 
-// --------------------------------------------------------------------------
-// Logo Grid
-// --------------------------------------------------------------------------
 .logo-grid {
   display: flex;
   align-items: center;
@@ -1016,9 +955,6 @@ body {
   }
 }
 
-// --------------------------------------------------------------------------
-// FAQ Section
-// --------------------------------------------------------------------------
 .faq-section {
   padding: map-get($spacers, 8) 0;
 
@@ -1132,9 +1068,6 @@ body {
   }
 }
 
-// --------------------------------------------------------------------------
-// CTA Block
-// --------------------------------------------------------------------------
 .cta-block {
   padding-top: 4rem;
   padding-bottom: 4rem;
@@ -1182,9 +1115,6 @@ body {
   }
 }
 
-// --------------------------------------------------------------------------
-// Footer
-// --------------------------------------------------------------------------
 .site-footer {
   background: $secondary;
   color: rgba($white, 0.7);
@@ -1241,9 +1171,6 @@ body {
   }
 }
 
-// --------------------------------------------------------------------------
-// Pre-footer CTA bar
-// --------------------------------------------------------------------------
 .prefooter-bar {
   background: $primary;
   color: $white;
@@ -1251,9 +1178,6 @@ body {
   font-size: $font-size-sm;
 }
 
-// --------------------------------------------------------------------------
-// Utility: Placeholder image
-// --------------------------------------------------------------------------
 .placeholder-img {
   background: $gray-200;
   border-radius: $border-radius-lg;
